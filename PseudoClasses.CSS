@@ -1,0 +1,49 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: black;
+    color: blueviolet;
+}
+
+h1 {
+    color: plum;
+}
+
+a {
+    color: paleturquoise;
+    text-decoration: none;
+}
+
+a:hover {
+    color: limegreen;
+}
+
+ul>li {
+    font-weight: bold;
+}
+
+h1+p {
+    background-color: blue;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+ul li:nth-child(3) {
+    background-color: burlywood;
+}
+
+p:not(:first-of-type) {
+    text-decoration:underline;
+}
+
+ul li::before {
+    content: "";
+}
+
+a::after {
+    content: "";
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: mediumaquamarine
+}
